@@ -1,0 +1,16 @@
+{
+  "name": "rocketbrain",
+  "version": "0.1.0",
+  "description": "Shared memory for your agents: a folder of markdown notes with an MCP server to search, read and add to it.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "rocketbrain": "src/cli.js" },
+  "files": ["src", "vault", "AGENTS.md", "rocketbrain.config.example.json", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["mcp", "memory", "agents", "notes", "second-brain", "claude", "grok"]
+}

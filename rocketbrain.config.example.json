@@ -1,0 +1,6 @@
+{
+  "dir": "~/RocketBrain",
+  "inbox": "inbox",
+  "context": ["brain/north-star.md", "brain/key-decisions.md", "brain/patterns.md", "brain/gotchas.md"],
+  "git": false
+}
